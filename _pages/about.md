@@ -7,10 +7,10 @@ redirect_from:
   - /about.html
 ---
 
-Welcome to my academic website. I am a Senior Researcher at the Trustworthy AI group within the HPES Lab at the Barcelona Supercomputer Center (BSC).
+Welcome to my academic website. I am a Senior Researcher at the Trustworthy AI group within the AI Institute at the Barcelona Supercomputer Center (BSC).
 
 Research Interests
 ======
 - Bridging Explainable AI and Causal Inference.
 - Establishing Quality Desiderata for Objective Evaluation of Explanations.
-- Aligning Explanations with Human Understanding via Concept-Based Methods.
+- Leveraging Mechanistic Interpretability tools for model understanding.
